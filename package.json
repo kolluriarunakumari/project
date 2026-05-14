@@ -1,0 +1,35 @@
+{
+  "name": "user-validation-automation",
+  "version": "1.0.0",
+  "description": "Automation project for user ID, password, and account ID validation",
+  "main": "src/userService.js",
+  "scripts": {
+    "start": "node src/userService.js",
+    "test": "jest",
+    "test:unit": "jest tests/userValidator.test.js --verbose",
+    "test:api": "jest tests/userApi.test.js --verbose",
+    "test:e2e": "npx playwright test tests/Userlogin.spec.js",
+    "test:e2e:headed": "npx playwright test tests/Userlogin.spec.js --headed",
+    "test:coverage": "jest --coverage",
+    "test:watch": "jest --watch",
+    "test:all": "jest && npx playwright test"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "axios-mock-adapter": "^1.22.0",
+    "jest": "^29.7.0"
+  },
+  "keywords": [
+    "testing",
+    "automation",
+    "jest",
+    "api"
+  ],
+  "author": "kolluriarunakumari",
+  "license": "MIT"
+}
